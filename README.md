@@ -32,7 +32,11 @@ A comprehensive SaaS platform for monitoring fleet safety and HOS (Hours of Serv
 
 ## 📸 Screenshots
 
-*(Add screenshots here)*
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ac0ed501-46ac-4fce-97e6-3f1053de6234" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/44235a4e-74d2-4934-bbea-9ff1f4b750a8" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/644c00e9-bbbd-4950-a839-afd628529ab3" />
+
+
 
 ## 📦 Getting Started
 
@@ -57,7 +61,7 @@ To see a live demo of the full system or discuss the implementation details of t
 
 -   **Email**: [Singhjashandeep8060@gmail.com]
 -   **LinkedIn**: [https://www.linkedin.com/in/jashandeep8060/]
--   **Portfolio**: [Your Portfolio URL]
+  
 
 ---
 *This repository is for demonstration purposes only.*
